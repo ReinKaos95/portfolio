@@ -1,147 +1,168 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Walter Gutierrez, desarrollador web. Conoce su experiencia y proyectos.">
 	<!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <!-- Google Fonts: Inter para texto, Outfit para encabezados (Ultra Moderno) -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" type="text/css" href="css/style.css">
-	<title>Portfolio Tech | Modern & Clean</title>
+	<title>Walter Gutierrez | Desarrollador web</title>
 </head>
 <body>
 
+<a class="skip-link" href="#main">Saltar al contenido</a>
 <header>
 	<div class="header">
-		<div class="navbar">
+    <a class="brand" href="#main" aria-label="Walter Gutierrez, inicio"><span class="brand-mark">W</span><span>Walter Gutierrez</span></a>
+		<nav class="navbar" aria-label="Navegación principal">
 			<ul>
 				<li><a href="#main">Inicio</a></li>
-				<li><a href="#aboutme">Sobre Mi</a></li>
+				<li><a href="#aboutme">Sobre mí</a></li>
 				<li><a href="#experiencia">Experiencia</a></li>
 				<li><a href="#portafolio">Portafolio</a></li>
 				<li><a href="#contact">Contacto</a></li>
 			</ul>
-		</div>
+		</nav>
 	</div>
 </header>
 
 <section id="main">
 	<div class="content">
 		<div id="present" class="reveal">
-			<p class="welcome">
-				<h2>Mi nombre es <span>Walter Gutierrez</span><br>Desarrollador Web</h2>
-			</p>
-			<p class="description">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-			<a href="#portafolio">Ir a mi portafolio</a>
+      <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Desarrollo web · Diseño y tecnología</p>
+			<h1>Hola, soy <span>Walter Gutierrez</span><br>Desarrollador web</h1>
+			<p class="description">Creo experiencias digitales claras, útiles y cuidadas. Explora mi trabajo y conoce las áreas en las que puedo ayudarte.</p>
+			<a class="button button-primary" href="#portafolio">Conoce mi trabajo <span aria-hidden="true">↗</span></a>
 		</div>
+    <a class="scroll-cue" href="#aboutme"><span aria-hidden="true">↓</span> Desliza para conocerme</a>
 	</div>
 </section>
 
 <section id="aboutme" class="reveal">
-  <div id="container">
-    <img src="img/pfp.jpg">
+  <div id="container" class="portrait-frame">
+    <img src="img/pfp.jpg" alt="Retrato de Walter Gutierrez" width="350" height="350">
+    <span class="portrait-caption"><span aria-hidden="true">✳</span> Creatividad y código</span>
   </div>
 
 	<div class="aboutme">
-    <h2>Hola, soy <span>Walter Gutierrez</span></h2>
-    <h3>Desarrollador Web</h3>
-    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-    <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-    <button type="button" onclick="location.href='public/CV.pdf'">Descargar CV</button>
+    <p class="eyebrow">Un poco sobre mí</p>
+    <h2>Ideas bien pensadas,<br><span>experiencias mejor hechas.</span></h2>
+    <p>Soy desarrollador web y me interesa crear productos digitales que combinen una buena experiencia con soluciones técnicas sólidas.</p>
+    <p>Trabajo en proyectos de frontend, backend y bases de datos, cuidando tanto los detalles visuales como la funcionalidad.</p>
+    <a class="button button-secondary" href="public/CV.pdf" target="_blank" rel="noopener">Ver mi CV <span aria-hidden="true">↗</span></a>
   </div>
 </section>
 
 <section id="experiencia">
-	<h3 class="title-sect reveal">Mi experiencia</h3>
+  <div class="section-heading reveal">
+    <p class="eyebrow">Lo que hago</p>
+	  <h2 class="title-sect">Áreas de experiencia</h2>
+    <p class="section-intro">Un enfoque versátil para construir soluciones digitales de principio a fin.</p>
+  </div>
 	<div class="rows">
-		<div class="experience reveal">
-			<span class="icons"><i class="fa-solid fa-code"></i></span>
+		<article class="experience reveal">
+			<span class="icons" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
 			<h4>Desarrollo Web</h4>
 			<ul class="experiences-list">
 				<li>Frontend</li>
 				<li>Backend</li>
 				<li>UI/UX</li>
 			</ul>
-			<p>Desarrollo de aplicaciones y soluciones en un entorno web, y sitios web para cualquier utilidad.</p>
-		</div>
-		<div class="experience reveal">
-			<span class="icons"><i class="fa-solid fa-database"></i></span>
+			<p>Aplicaciones y sitios web funcionales, con atención a la experiencia de las personas.</p>
+		</article>
+		<article class="experience reveal">
+			<span class="icons" aria-hidden="true"><i class="fa-solid fa-database"></i></span>
 			<h4>Bases de Datos</h4>
 			<ul class="experiences-list">
-				<li>Relacional</li>
+				<li>Relacionales</li>
 				<li>NoSQL</li>
-				<li>Optimization</li>
+				<li>Optimización</li>
 			</ul>
-			<p>Diseño y manejo de arquitecturas de bases de datos para garantizar escalabilidad y rendimiento optimizado.</p>
-		</div>
-		<div class="experience reveal">
-			<span class="icons"><i class="fa-solid fa-desktop"></i></span>
-			<h4>Aplicaciones Desktop</h4>
+			<p>Diseño y gestión de datos con foco en organización, rendimiento y escalabilidad.</p>
+		</article>
+		<article class="experience reveal">
+			<span class="icons" aria-hidden="true"><i class="fa-solid fa-desktop"></i></span>
+			<h4>Aplicaciones de escritorio</h4>
 			<ul class="experiences-list">
 				<li>Java</li>
 				<li>C#</li>
-				<li>Stand-alone</li>
+				<li>Aplicaciones nativas</li>
 			</ul>
-			<p>Desarrollo y escritura de sistemas stand-alone nativos, principalmente del lado de servidor o cliente local.</p>
-		</div>
+			<p>Herramientas de escritorio para resolver necesidades específicas de forma confiable.</p>
+		</article>
 	</div>
 </section>
 
 <section id="portafolio" class="reveal">
-	<h3>Portafolio</h3>
+  <div class="section-heading">
+    <p class="eyebrow">Selección de proyectos</p>
+	  <h2>Trabajo destacado</h2>
+    <p class="section-intro">Una muestra de proyectos y soluciones en los que he trabajado.</p>
+  </div>
   <!-- Slideshow container -->
-  <div class="slideshow-container">
-    <div class="mySlides fade">
+  <div class="slideshow-container" role="region" aria-roledescription="carrusel" aria-label="Proyectos destacados">
+    <div class="mySlides fade" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
       <div class="numbertext">1 / 3</div>
-      <img src="img/image.png" style="width:100%">
+      <img src="img/image.png" alt="Vista previa del proyecto Landing page" width="1000" height="550">
       <div class="text">Landing page</div>
     </div>
-    <div class="mySlides fade">
+    <div class="mySlides fade" role="group" aria-roledescription="diapositiva" aria-label="2 de 3">
       <div class="numbertext">2 / 3</div>
-      <img src="img/image2.png" style="width:100%">
-      <div class="text">Gestor de equipos</div>
+      <img src="img/image2.png" alt="Vista previa del proyecto Gestor de equipos" width="1000" height="550">
+      <div class="text">Sistema de correo estilo Zimbra</div>
     </div>
-    <div class="mySlides fade">
+    <div class="mySlides fade" role="group" aria-roledescription="diapositiva" aria-label="3 de 3">
       <div class="numbertext">3 / 3</div>
-      <img src="img/image3.png" style="width:100%">
-      <div class="text">Sistema Zimbra de Correos (Actual.)</div>
+      <img src="img/image3.png" alt="Vista previa de la implementación del sistema de correo Zimbra" width="1000" height="550">
+      <div class="text">Sistema de gestion de equipo</div>
     </div>
     <!-- Controles del Slider -->
-    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    <button class="prev" type="button" onclick="plusSlides(-1)" aria-label="Ver proyecto anterior"><span aria-hidden="true">&#10094;</span></button>
+    <button class="next" type="button" onclick="plusSlides(1)" aria-label="Ver proyecto siguiente"><span aria-hidden="true">&#10095;</span></button>
   </div>
-  <br>
   <!-- Puntos indicadores -->
-  <div class="dots-container">
-    <span class="dot" onclick="currentSlide(1)"></span>
-    <span class="dot" onclick="currentSlide(2)"></span>
-    <span class="dot" onclick="currentSlide(3)"></span>
+  <div class="dots-container" role="group" aria-label="Seleccionar proyecto">
+    <button class="dot" type="button" onclick="currentSlide(1)" aria-label="Ver proyecto 1"></button>
+    <button class="dot" type="button" onclick="currentSlide(2)" aria-label="Ver proyecto 2"></button>
+    <button class="dot" type="button" onclick="currentSlide(3)" aria-label="Ver proyecto 3"></button>
   </div>
 </section>
 
 <section id="contact" class="reveal">
-	<h3 class="contact-text">Contacta conmigo</h3>
+  <div class="section-heading">
+    <p class="eyebrow">¿Hablamos?</p>
+	  <h2 class="contact-text">Cuéntame tu idea</h2>
+    <p class="section-intro">Completa el formulario y empecemos a conversar sobre tu próximo proyecto.</p>
+  </div>
 	<div class="container-form">
-		<form action="">
+		<form aria-label="Formulario de contacto">
 			<div class="stack half">
-				<input type="text" name="" placeholder="Nombre" class="input-half">
-				<input type="email" name="" placeholder="Email" class="input-half">
+        <div class="field">
+          <label for="contact-name">Nombre</label>
+				  <input id="contact-name" type="text" name="name" autocomplete="name" placeholder="Tu nombre" class="input-half">
+        </div>
+        <div class="field">
+          <label for="contact-email">Correo electrónico</label>
+				  <input id="contact-email" type="email" name="email" autocomplete="email" placeholder="tu@correo.com" class="input-half">
+        </div>
 			</div>
-			<div class="stack">
-				<input type="text" name="" placeholder="Asunto" class="input-full">
+			<div class="stack field">
+        <label for="contact-subject">Asunto</label>
+				<input id="contact-subject" type="text" name="subject" placeholder="¿De qué te gustaría hablar?" class="input-full">
 			</div>
-			<div class="stack">
-				<textarea cols="30" rows="10" class="input-full" placeholder="Mensaje..."></textarea>
+			<div class="stack field">
+        <label for="contact-message">Mensaje</label>
+				<textarea id="contact-message" name="message" cols="30" rows="6" class="input-full" placeholder="Cuéntame un poco más..."></textarea>
 			</div>
-			<button type="button">Enviar</button>
+			<button type="button">Preparar mensaje <span aria-hidden="true">↗</span></button>
 		</form>
 	</div>
 </section>
 
 <footer>
-  <p>&copy; 2026 Walter Gutierrez. Todos los derechos reservados.</p>
+  <p>&copy; 2026 Walter Gutierrez <span aria-hidden="true">·</span> Hecho con intención.</p>
 </footer>
 
 <script src="js/slider.js"></script>
@@ -150,7 +171,10 @@
     // 1. Animaciones de Revelado (con efecto escalonado para tarjetas)
     const reveals = document.querySelectorAll(".reveal");
 
-    const revealObserver = new IntersectionObserver((entries, observer) => {
+    if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      reveals.forEach(reveal => reveal.classList.add("active"));
+    } else {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           // Efecto escalonado para las tarjetas de experiencia
@@ -165,26 +189,12 @@
     }, {
       threshold: 0.15,
       rootMargin: "0px 0px -40px 0px"
-    });
+      });
 
-    reveals.forEach(reveal => {
-      revealObserver.observe(reveal);
-    });
-
-    // 2. Transición suave en el menú de navegación interceptando clics
-    document.querySelectorAll('.navbar a').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            const targetId = this.getAttribute('href').substring(1);
-            const targetElement = document.getElementById(targetId);
-            if(targetElement) {
-                window.scrollTo({
-                    top: targetElement.offsetTop - 80, // offset para no tapar con el header fijo
-                    behavior: 'smooth'
-                });
-            }
-        });
-    });
+      reveals.forEach(reveal => {
+        revealObserver.observe(reveal);
+      });
+    }
   });
 </script>
 </body>

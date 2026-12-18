@@ -1,9 +1,12 @@
 let slideIndex = 1;
 let slideInterval;
 let slideshowContainer = document.querySelector('.slideshow-container');
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 showSlides(slideIndex);
-startSlideShow();
+if (!prefersReducedMotion) {
+  startSlideShow();
+}
 
 function plusSlides(n) {
   showSlides(slideIndex += n);
@@ -29,7 +32,8 @@ function showSlides(n) {
     slides[i].classList.remove("fade");
   }
   for (i = 0; i < dots.length; i++) {
-    dots[i].className = dots[i].className.replace(" active", "");
+    dots[i].classList.remove("active");
+    dots[i].setAttribute("aria-current", "false");
   }
   
   slides[slideIndex-1].style.display = "block";
@@ -37,8 +41,9 @@ function showSlides(n) {
   void slides[slideIndex-1].offsetWidth;
   slides[slideIndex-1].classList.add("fade");
   
-  if (dots.length > 0) {
-    dots[slideIndex-1].className += " active";
+  if (dots.length > 0 && dots[slideIndex-1]) {
+    dots[slideIndex-1].classList.add("active");
+    dots[slideIndex-1].setAttribute("aria-current", "true");
   }
 }
 
@@ -57,6 +62,14 @@ if (slideshowContainer) {
     clearInterval(slideInterval);
   });
   slideshowContainer.addEventListener('mouseleave', () => {
-    startSlideShow();
+    if (!prefersReducedMotion) startSlideShow();
+  });
+  slideshowContainer.addEventListener('focusin', () => {
+    clearInterval(slideInterval);
+  });
+  slideshowContainer.addEventListener('focusout', event => {
+    if (!prefersReducedMotion && !slideshowContainer.contains(event.relatedTarget)) {
+      startSlideShow();
+    }
   });
 }
