@@ -53,7 +53,7 @@ function startSlideShow() {
 
 function resetInterval() {
   clearInterval(slideInterval);
-  startSlideShow();
+  if (!prefersReducedMotion) startSlideShow();
 }
 
 // Pausa el auto-slider si el usuario tiene el mouse encima
